@@ -1,0 +1,7 @@
+{
+  "name": "Hi, Kuku! Audio Enhancer",
+  "description": "Professional-grade video audio enhancement tool that reduces noise and clarifies voices using AI and Web Audio technology.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
